@@ -1,0 +1,31 @@
+{
+    "workouts": [
+        {
+            "id": "ef36538c-d22e-457d-b942-20c21f742eff",
+            "workout_category": "Mind-body",
+            "starting_date": "27-10-2026",
+            "end_date": "27-10-2026",
+            "created_at": "27-10-2026"
+        }
+    ],
+    "exercise_log": [
+        {
+            "id": "60a53bf5-9edd-462e-931a-2ead0eb1fd2a",
+            "category": "Mind-body",
+            "exercise": "Yoga",
+            "Intensity": "Medium",
+            "duration": 60.0,
+            "timestamp": "27-10-2026"
+        }
+    ],
+    "calorie_history": [
+        {
+            "id": "447ab2c5-5bad-4835-936b-2af548d78a83",
+            "exercise": "Bench Press",
+            "duration": 45.0,
+            "intensity": "Medium",
+            "calories": 438.75,
+            "timestamp": "27-10-2026"
+        }
+    ]
+}
